@@ -1,5 +1,8 @@
 # Spring Boot Security Task
 
+# My name: AKINTOYE TEMITOPE BENEDICT
+# Owner: AKINTOYE TEMITOPE BENEDICT
+
 ## Overview
 
 This repository demonstrates a modular Spring Boot solution for authentication and authorization. It is designed for reusability and clean architecture. The solution consists of two modules:
